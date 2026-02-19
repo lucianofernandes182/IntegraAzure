@@ -1,0 +1,47 @@
+# Dependências
+node_modules/
+vendor/
+packages/
+
+# Build/Output
+dist/
+build/
+out/
+bin/
+obj/
+
+# Ambientes
+.env
+.env.local
+.env.*.local
+
+# Editors e IDEs
+.vscode/
+.next/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Arquivos temporários
+*.tmp
+.cache/
+temp/
+tmp/
+
+# Sistemas Operacionais
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
